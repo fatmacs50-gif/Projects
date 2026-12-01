@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "Constr": "Server=DESKTOP-9CAK8MQ;Database=ConferenceDb;Trusted_Connection=True;TrustServerCertificate=True;"
+  }
+}
